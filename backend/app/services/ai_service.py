@@ -53,11 +53,10 @@ async def _post_gemini_model(
     model: str,
     payload: Dict[str, Any],
 ) -> str:
-    url = (
-        f"https://generativelanguage.googleapis.com/v1beta/models/"
-        f"{model}:generateContent?key={settings.GEMINI_API_KEY}"
-    )
-    resp = await client.post(url, json=payload)
+    # The key goes in a header, never in the URL, so it can't leak into error messages or logs
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    headers = {"x-goog-api-key": settings.GEMINI_API_KEY}
+    resp = await client.post(url, json=payload, headers=headers)
     resp.raise_for_status()
     data = resp.json()
     return data["candidates"][0]["content"]["parts"][0]["text"]

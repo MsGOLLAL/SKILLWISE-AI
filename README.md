@@ -110,7 +110,7 @@ Missing and weak skills are sorted with the most important first.
 AI-PROJECT/
 ├── README.md
 ├── Dockerfile               Builds the frontend and runs the backend (production)
-├── render.yaml              Render deployment: web service + PostgreSQL
+├── render.yaml              Render deployment (web service; database on Neon)
 ├── SkillWise_AI_Project_Guide.pdf
 ├── backend/
 │   ├── app/
@@ -308,19 +308,28 @@ The tests in [tests/test_api.py](backend/tests/test_api.py) use a separate datab
 
 ## Production deployment
 
-The repository is ready for **[Render](https://render.com)**: one web service (built from the [Dockerfile](Dockerfile)) and a free PostgreSQL database, both described in [render.yaml](render.yaml). The Docker image builds the React frontend and FastAPI serves it, so the whole app lives at one address.
+The repository is ready for **[Render](https://render.com)** (website) with a **[Neon](https://neon.tech)** PostgreSQL database. Both have free plans that do not expire. The web service is built from the [Dockerfile](Dockerfile) and described in [render.yaml](render.yaml). The Docker image builds the React frontend and FastAPI serves it, so the whole app lives at one address.
 
-### Deploy on Render
+Live site: **https://skillwise-ai-dazf.onrender.com**
 
-1. Sign in to [Render](https://dashboard.render.com) with GitHub, and give Render access to this repository.
+### 1. Create the database (Neon)
+
+1. Sign up at [neon.tech](https://neon.tech) and create a project (pick the region closest to your Render service, for example Singapore).
+2. On the project dashboard, click **Connect** and copy the connection string. It looks like `postgresql://user:password@ep-....neon.tech/neondb?sslmode=require`. Keep it secret.
+
+### 2. Deploy the website (Render)
+
+1. Sign in to [Render](https://dashboard.render.com) with GitHub and give Render access to this repository.
 2. Click **New → Blueprint** and choose this repository. Render reads `render.yaml`.
-3. When asked, paste your **`GEMINI_API_KEY`**. `APP_SECRET_KEY` is generated for you and `DATABASE_URL` is connected to the new database automatically.
-4. Click **Apply**. The first build takes about 5–10 minutes.
-5. Open the service's address, for example `https://skillwise-ai.onrender.com` (Render may add a suffix if the name is taken). Check `/api/health`.
+3. When asked, paste **`DATABASE_URL`** (the Neon connection string) and **`GEMINI_API_KEY`**. `APP_SECRET_KEY` is generated for you.
+4. Click **Apply**. The first build takes about 5–10 minutes. Tables are created automatically on first start.
+5. Open the service's address and check `/api/health`.
 
 Every push to `main` redeploys automatically.
 
-**Free tier notes:** the service sleeps after 15 minutes without visits, so the first visit afterwards takes about a minute. Render's free PostgreSQL database expires after 30 days.
+**Switching an existing service to Neon:** open the service → **Environment**, replace `DATABASE_URL` with the Neon connection string, then **Save, rebuild, and deploy**. Accounts stored in the old database are not copied; users register again. A Render free database that is no longer used can then be deleted.
+
+**Free tier notes:** the Render service sleeps after 15 minutes without visits, so the first visit afterwards takes about a minute. Neon's free database pauses when idle and wakes automatically on the next request.
 
 **Google sign-in (optional):** add `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` in the service's **Environment** tab, and register `https://<your-address>/api/auth/google/callback` in Google Cloud Console. The redirect address is set from Render's URL automatically.
 

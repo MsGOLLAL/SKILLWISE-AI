@@ -1,0 +1,1126 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 10674
+>>
+stream
+0.5670000000000001 w
+0 G
+0.15 0.39 0.92 rg
+0. 841.8899999999999864 595.2799999999999727 -96.3779527559055254 re
+f
+BT
+/F2 18 Tf
+20.6999999999999993 TL
+1. g
+45.354330708661422 799.3703149606299121 Td
+(SkillWise AI — Project Explanation & Presentation Guide) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+1. g
+45.354330708661422 776.69314960629913 Td
+(AI-Powered Personal Skill Gap Analyzer & Career Roadmap Generator \(BCS515B\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+1. g
+45.354330708661422 759.6852755905511003 Td
+(Bangalore Institute of Technology | Department of Computer Science & Engineering) Tj
+ET
+0.94 0.96 1. rg
+45.354330708661422 722.8348818897637784 504.5713385826770718 -22.677165354330711 re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.118 0.251 0.686 rg
+51.0236220472441033 707.2443307086614368 Td
+(1. Problem Statement & Domain) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 685.9844881889763428 Td
+(Domain: Education & Student Productivity. Many college students and job seekers struggle to understand which) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 672.3781889763779418 Td
+(specific technical and soft skills they lack for their target industry role, how ready they are today, and in what order) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 658.7718897637795408 Td
+(they should learn missing skills.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 640.9136220472440755 Td
+(• Objectives: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+110.5886220472441011 640.9136220472440755 Td
+(Benchmark user skills against 10 real-world tech & analytics roles, compute an objective) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 627.8742519685039269 Td
+(readiness score, parse PDF resumes, and generate a 4-level personalized learning roadmap.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 614.8348818897637784 Td
+(• Target Users: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+118.8536220472441016 614.8348818897637784 Td
+(College students, fresh graduates, and career switchers preparing for software, data, cloud,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 601.7955118110236299 Td
+(security, and design roles.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 588.7561417322834814 Td
+(• Inputs: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+91.2086220472441056 588.7561417322834814 Td
+(Educational qualification, experience level, programming languages, self-rated technical/soft skills) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 575.7167716535434465 Td
+(\(0-100%\), weekly study hours, target role, and PDF resumes.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 562.677401574803298 Td
+(• Expected Outputs: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+143.6486220472441175 562.677401574803298 Td
+(Weighted career readiness score, radar/bar comparison charts, prioritized missing skills,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 549.6380314960631495 Td
+(4-level interactive roadmap \(exportable as PDF\), resume match score, and AI career coaching.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 536.5986614173230009 Td
+(• Constraints: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+115.3386220472441295 536.5986614173230009 Td
+(API keys must stay server-side \(.env\), external APIs must be cached/rate-limited, and PDF) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 523.5592913385828524 Td
+(uploads are capped at 5 MB.) Tj
+ET
+0.94 0.96 1. rg
+45.354330708661422 516.1892125984253425 504.5713385826770718 -22.677165354330711 re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.118 0.251 0.686 rg
+51.0236220472441033 500.5986614173229441 Td
+(2. Technologies & AI Tools Used) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 479.338818897637907 Td
+(• AI Provider \(Google Gemini / OpenAI\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+231.5236220472440039 479.338818897637907 Td
+(Uses Gemini 2.0 Flash \(or OpenAI GPT-4o-mini\) via REST API with) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 466.2994488188977584 Td
+(structured JSON output \(responseMimeType: application/json\) for skill recommendations, 4-level roadmap) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 453.2600787401576099 Td
+(generation, and conversational career coaching.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 440.2207086614174614 Td
+(• Backend Framework: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+155.3336220472440914 440.2207086614174614 Td
+(Python FastAPI + Uvicorn + SQLAlchemy ORM + SQLite \(local dev\) / PostgreSQL) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 427.1813385826773128 Td
+(\(production\).) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 414.1419685039371643 Td
+(• Frontend Framework: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+157.0436220472440993 414.1419685039371643 Td
+(React 18 + TypeScript + Tailwind CSS + Recharts \(interactive radar, bar, and trend) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 401.1025984251970158 Td
+(charts\) + jsPDF \(client-side roadmap PDF export\).) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 388.0632283464568673 Td
+(• External APIs: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+123.6986220472441005 388.0632283464568673 Td
+(ESCO Occupational API \(EU Skills & Occupations taxonomy\), GitHub REST API \(open-source) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 375.0238582677167756 Td
+(learning repositories\), and optional O*NET, YouTube Data API, Adzuna/JSearch Jobs API, and Google OAuth) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 361.984488188976627 Td
+(2.0.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 348.9451181102364785 Td
+(• Security: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+100.0436220472440993 348.9451181102364785 Td
+(PBKDF2-HMAC-SHA256 password hashing \(200,000 iterations + 16-byte salt\) and signed JWT) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 335.90574803149633 Td
+(Bearer tokens.) Tj
+ET
+0.94 0.96 1. rg
+45.354330708661422 328.5356692913388201 504.5713385826770718 -22.677165354330711 re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.118 0.251 0.686 rg
+51.0236220472441033 312.9451181102365354 Td
+(3. System Architecture & Workflow) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 291.6852755905514414 Td
+(SkillWise AI follows a clean 3-tier architecture: \(1\) React SPA Frontend on port 5173 communicates via REST JSON) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 278.0789763779530404 Td
+(over /api/* with JWT Authorization headers; \(2\) FastAPI Backend on port 8000 validates requests with Pydantic,) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 264.4726771653545256 Td
+(enforces auth, runs the weighted skill-matching engine, and orchestrates external APIs with TTL caching; \(3\)) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 250.8663779527561246 Td
+(SQLite/PostgreSQL Database stores users, profiles, analyses, roadmaps, resume scans, saved jobs/resources, and) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 237.2600787401576099 Td
+(chat history.) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.051 0.58 0.533 rg
+45.354330708661422 219.4018110236221446 Td
+(End-to-End User Workflow) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 203.811259842519803 Td
+(• Step 1 \(Profile & Auth\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+163.2186220472440823 203.811259842519803 Td
+(User registers/logs in -> protected dashboard loads baseline readiness metrics from) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 190.7718897637796545 Td
+(their profile.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 177.7325196850395059 Td
+(• Step 2 \(Skill Gap Analyzer\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+182.6936220472441335 177.7325196850395059 Td
+(User submits skills & target role -> backend runs weighted formula + Gemini API) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 164.6931496062993574 Td
+(-> returns readiness score, radar chart data, and recommendations.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 151.6537795275592089 Td
+(• Step 3 \(Career Roadmap\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+175.7586220472440743 151.6537795275592089 Td
+(User generates a 4-level roadmap \(Beginner, Intermediate, Advanced,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 138.6144094488190603 Td
+(Industry-Ready\) -> checks off milestones -> completion % updates in DB -> exports to PDF.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 125.5750393700789118 Td
+(• Step 4 \(Resume & Assistant\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+191.4336220472441141 125.5750393700789118 Td
+(User uploads a PDF resume -> pypdf extracts text -> role-keyword matcher) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 112.5356692913387633 Td
+(scores fit; AI Career Assistant answers questions using anonymized profile context.) Tj
+ET
+0.94 0.96 1. rg
+45.354330708661422 105.165590551181225 504.5713385826770718 -22.677165354330711 re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.118 0.251 0.686 rg
+51.0236220472441033 89.5750393700789118 Td
+(4. AI Capabilities & Weighted Scoring Methodology) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.392 0.455 0.545 rg
+45.354330708661422 22.6771653543306684 Td
+(SkillWise AI — Project Preparation & Explanation Guide | Page 1 of 2) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 10543
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.051 0.58 0.533 rg
+45.354330708661422 785.1970866141732586 Td
+(Weighted Skill-Matching Formula \(No Random Scores\)) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 769.6065354330708033 Td
+(Every required skill for a role has an importance weight: High = 3.0 \(target 85%\), Medium = 2.0 \(target 75%\), Low =) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 756.0002362204724022 Td
+(1.0 \(target 65%\). For each skill i, ratio_i = min\(UserProficiency / TargetProficiency, 1.0\). Overall Readiness Score =) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 742.3939370078740012 Td
+(100 * Sum\(weight_i * ratio_i\) / Sum\(weight_i\).) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.051 0.58 0.533 rg
+45.354330708661422 724.5356692913385359 Td
+(AI Techniques Applied) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 708.9451181102361943 Td
+(• Prompt Engineering & Structured JSON: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+241.688622047244138 708.9451181102361943 Td
+(System prompts enforce strict JSON schemas for roadmaps and) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 695.9057480314960458 Td
+(recommendations so the frontend renders reliable cards without parsing errors.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 682.8663779527558972 Td
+(• Context-Aware Q&A: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+153.243622047244088 682.8663779527558972 Td
+(AI Career Assistant injects anonymized user context \(role, skills, hours,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 669.8270078740157487 Td
+(experience—never email/PII\) plus recent chat history.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 656.7876377952756002 Td
+(• Document Analysis: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+150.5836220472440914 656.7876377952756002 Td
+(PDF Resume Analyzer validates %PDF headers, extracts text via pypdf, and identifies) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 643.7482677165354517 Td
+(skills, education, projects, certifications, and missing ATS keywords.) Tj
+ET
+0.94 0.96 1. rg
+45.354330708661422 636.3781889763779418 504.5713385826770718 -22.677165354330711 re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.118 0.251 0.686 rg
+51.0236220472441033 620.7876377952756002 Td
+(5. Testing & Verification Results) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 599.5277952755905062 Td
+(• Automated Backend Tests \(pytest\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+217.1786220472440903 599.5277952755905062 Td
+(6/6 tests passed: health & config status, 401 enforcement on protected) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 586.4884251968503577 Td
+(routes, registration/login/profile CRUD, deterministic skill-gap scoring, roadmap generation & milestone) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 573.4490551181102092 Td
+(progress updates, and password reset flow.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 560.4096850393700606 Td
+(• Frontend Production Build: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+182.8836220472440743 560.4096850393700606 Td
+(tsc -b && vite build passed with 0 TypeScript or bundling errors.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 547.3703149606299121 Td
+(• Live API Check: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+131.1086220472440971 547.3703149606299121 Td
+(Verified /api/config/status returns ai_provider: "gemini", ai_configured: true, esco_api: true,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 534.3309448818897636 Td
+(and github_configured: true.) Tj
+ET
+0.94 0.96 1. rg
+45.354330708661422 526.9608661417323674 504.5713385826770718 -22.677165354330711 re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.118 0.251 0.686 rg
+51.0236220472441033 511.3703149606300258 Td
+(6. Live Demonstration Script \(For Presentation\)) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 490.1104724409449886 Td
+(• 1. Landing Page \(30 sec\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+173.0986220472441346 490.1104724409449886 Td
+(Show the Hero section, interactive 4-stage roadmap preview, and Light/Dark mode) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 477.0711023622047833 Td
+(toggle.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 464.0317322834646347 Td
+(• 2. Auth & Dashboard \(45 sec\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+194.188622047244138 464.0317322834646347 Td
+(Log in, show personalized readiness score, Technical vs. Soft Skill bar chart,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 450.9923622047244862 Td
+(and weekly learning goal.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 437.9529921259843377 Td
+(• 3. Skill Gap Analyzer \(1 min\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+189.7236220472441062 437.9529921259843377 Td
+(Adjust skill sliders, click Analyze, explain the weighted formula, and show the) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 424.9136220472441892 Td
+(Radar Chart + Missing Skills.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 411.8742519685040975 Td
+(• 4. Career Roadmap & PDF Export \(1 min\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+246.4386220472440527 411.8742519685040975 Td
+(Generate a 4-level roadmap, check off a milestone to show live) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 398.8348818897639489 Td
+(progress update, and click Download PDF.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 385.7955118110238004 Td
+(• 5. Resume Analyzer & AI Assistant \(1 min\): ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+252.7086220472440914 385.7955118110238004 Td
+(Upload a sample PDF resume to show keyword matching, then) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 372.7561417322836519 Td
+(ask the AI Career Assistant a question powered by Gemini.) Tj
+ET
+0.94 0.96 1. rg
+45.354330708661422 365.386062992126142 504.5713385826770718 -22.677165354330711 re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.118 0.251 0.686 rg
+51.0236220472441033 349.7955118110238004 Td
+(7. Expected Viva Questions & Model Answers) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 328.5356692913387633 Td
+(• Q1: Why use a weighted formula instead of asking the AI to guess a score?: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+400.2436220472439459 328.5356692913387633 Td
+(LLMs can give inconsistent) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 315.4962992125986148 Td
+(scores on identical inputs. A deterministic weighted formula guarantees reproducible, explainable scores) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 302.4569291338584662 Td
+(while Gemini generates personalized recommendations and roadmaps.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 289.4175590551183177 Td
+(• Q2: How do you protect user privacy and API keys?: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+295.2686220472441505 289.4175590551183177 Td
+(All API keys live in backend/.env and never reach the) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 276.3781889763781692 Td
+(browser. The AI assistant strips PII \(email/name\) before sending profile context to Gemini.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 263.3388188976380206 Td
+(• Q3: How is the database structured?: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+227.3436220472441107 263.3388188976380206 Td
+(10 relational SQLAlchemy tables \(users, user_profiles, skill_analyses,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 250.2994488188978721 Td
+(roadmaps, resume_analyses, saved_resources, saved_jobs, chat_messages, api_cache,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 237.2600787401577236 Td
+(password_reset_tokens\) scoped by user_id.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 224.2207086614176887 Td
+(• Q4: What happens if an external API key is missing?: ) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+297.6436220472442074 224.2207086614176887 Td
+(The backend detects missing keys in config.py and) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 211.1813385826775402 Td
+(returns a clear configuration notice to the UI rather than fabricating fake jobs or responses.) Tj
+ET
+0.94 0.96 1. rg
+45.354330708661422 203.8112598425200019 504.5713385826770718 -22.677165354330711 re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.118 0.251 0.686 rg
+51.0236220472441033 188.2207086614176887 Td
+(8. Acknowledgment of AI Tools) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 166.9608661417325948 Td
+(This project utilizes Google Gemini API \(gemini-2.0-flash\) and supports OpenAI API \(gpt-4o-mini\) for structured) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 153.3545669291341937 Td
+(career recommendations, roadmap generation, and conversational guidance. All architectural decisions, weighted) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+45.354330708661422 139.748267716535679 Td
+(scoring logic, database models, and UI workflows were reviewed, tested, and verified by the project team.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.392 0.455 0.545 rg
+45.354330708661422 22.6771653543306684 Td
+(SkillWise AI — Project Preparation & Explanation Guide | Page 2 of 2) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 2.5.2)
+/CreationDate (D:20261216102747+05'30')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000021612 00000 n 
+0000023437 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000010879 00000 n 
+0000011016 00000 n 
+0000021675 00000 n 
+0000021800 00000 n 
+0000021930 00000 n 
+0000022063 00000 n 
+0000022201 00000 n 
+0000022325 00000 n 
+0000022454 00000 n 
+0000022586 00000 n 
+0000022722 00000 n 
+0000022850 00000 n 
+0000022977 00000 n 
+0000023106 00000 n 
+0000023239 00000 n 
+0000023341 00000 n 
+0000023687 00000 n 
+0000023773 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <3810401FD738A5AC63DB6F098DB46416> <3810401FD738A5AC63DB6F098DB46416> ]
+>>
+startxref
+23877
+%%EOF

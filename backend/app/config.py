@@ -8,6 +8,20 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
+# Render sets this to the public https:// address of the service
+RENDER_EXTERNAL_URL = os.getenv("RENDER_EXTERNAL_URL", "").rstrip("/")
+
+
+def _database_url() -> str:
+    """Read DATABASE_URL; hosted PostgreSQL URLs are switched to the psycopg 3 driver."""
+    url = os.getenv("DATABASE_URL", "").strip()
+    if not url:
+        return f"sqlite:///{(BASE_DIR / 'skillwise.db').as_posix()}"
+    for prefix in ("postgres://", "postgresql://"):
+        if url.startswith(prefix):
+            return "postgresql+psycopg://" + url[len(prefix):]
+    return url
+
 
 class Settings:
     """Centralized configuration for SkillWise AI backend."""
@@ -18,8 +32,8 @@ class Settings:
     ACCESS_TOKEN_EXPIRE_HOURS: int = int(os.getenv("ACCESS_TOKEN_EXPIRE_HOURS", "24"))
     REMEMBER_ME_EXPIRE_DAYS: int = int(os.getenv("REMEMBER_ME_EXPIRE_DAYS", "30"))
 
-    DATABASE_URL: str = os.getenv("DATABASE_URL", f"sqlite:///{(BASE_DIR / 'skillwise.db').as_posix()}")
-    FRONTEND_URL: str = os.getenv("FRONTEND_URL", "http://localhost:5173")
+    DATABASE_URL: str = _database_url()
+    FRONTEND_URL: str = os.getenv("FRONTEND_URL", RENDER_EXTERNAL_URL or "http://localhost:5173").rstrip("/")
 
     # AI (Google Gemini)
     GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "").strip()
@@ -29,7 +43,8 @@ class Settings:
     GOOGLE_CLIENT_ID: str = os.getenv("GOOGLE_CLIENT_ID", "").strip()
     GOOGLE_CLIENT_SECRET: str = os.getenv("GOOGLE_CLIENT_SECRET", "").strip()
     GOOGLE_REDIRECT_URI: str = os.getenv(
-        "GOOGLE_REDIRECT_URI", "http://localhost:8000/api/auth/google/callback"
+        "GOOGLE_REDIRECT_URI",
+        f"{RENDER_EXTERNAL_URL or 'http://localhost:8000'}/api/auth/google/callback",
     ).strip()
 
     # Occupational APIs

@@ -109,6 +109,8 @@ Missing and weak skills are sorted with the most important first.
 ```
 AI-PROJECT/
 ├── README.md
+├── Dockerfile               Builds the frontend and runs the backend (production)
+├── render.yaml              Render deployment: web service + PostgreSQL
 ├── SkillWise_AI_Project_Guide.pdf
 ├── backend/
 │   ├── app/
@@ -306,11 +308,25 @@ The tests in [tests/test_api.py](backend/tests/test_api.py) use a separate datab
 
 ## Production deployment
 
-1. **Database:** set `DATABASE_URL` to PostgreSQL, for example `postgresql+psycopg://user:password@host:5432/skillwise`, and install a PostgreSQL driver (`pip install "psycopg[binary]"`).
-2. **Security:** set a strong random `APP_SECRET_KEY`, set `FRONTEND_URL` to your real domain, and serve the site over HTTPS.
-3. **Google sign-in:** change `GOOGLE_REDIRECT_URI` to your real backend address and add it in Google Cloud Console.
-4. **Frontend:** run `npm run build` in `frontend/` and host the `dist/` folder (Vercel, Netlify or Nginx). Route `/api` to the FastAPI backend.
-5. **Backend:** run without `--reload`, for example `uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 2`, behind a reverse proxy.
+The repository is ready for **[Render](https://render.com)**: one web service (built from the [Dockerfile](Dockerfile)) and a free PostgreSQL database, both described in [render.yaml](render.yaml). The Docker image builds the React frontend and FastAPI serves it, so the whole app lives at one address.
+
+### Deploy on Render
+
+1. Sign in to [Render](https://dashboard.render.com) with GitHub, and give Render access to this repository.
+2. Click **New → Blueprint** and choose this repository. Render reads `render.yaml`.
+3. When asked, paste your **`GEMINI_API_KEY`**. `APP_SECRET_KEY` is generated for you and `DATABASE_URL` is connected to the new database automatically.
+4. Click **Apply**. The first build takes about 5–10 minutes.
+5. Open the service's address, for example `https://skillwise-ai.onrender.com` (Render may add a suffix if the name is taken). Check `/api/health`.
+
+Every push to `main` redeploys automatically.
+
+**Free tier notes:** the service sleeps after 15 minutes without visits, so the first visit afterwards takes about a minute. Render's free PostgreSQL database expires after 30 days.
+
+**Google sign-in (optional):** add `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` in the service's **Environment** tab, and register `https://<your-address>/api/auth/google/callback` in Google Cloud Console. The redirect address is set from Render's URL automatically.
+
+### Other hosts
+
+The [Dockerfile](Dockerfile) runs on any Docker host. Set `DATABASE_URL` (PostgreSQL URLs such as `postgres://…` are supported), `APP_SECRET_KEY`, `GEMINI_API_KEY`, and `FRONTEND_URL` to the public address. The container listens on `$PORT` (default 8000).
 
 ---
 
